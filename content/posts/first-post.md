@@ -7,3 +7,5 @@ title = 'First Post'
 This is my CI/CD website.
 
 Welcome to my first post.
+
+hi
